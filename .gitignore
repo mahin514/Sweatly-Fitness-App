@@ -1,0 +1,16 @@
+
+# Flutter/Dart/Pub
+.dart_tool/
+.packages
+pubspec.lock
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# IDE / System
+.idea/
+.vscode/
+.DS_Store
+
+# MacOS build folders
+macos/Flutter/ephemeral/

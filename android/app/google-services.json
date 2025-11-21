@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "359588407273",
+    "project_id": "sweatly-e05de",
+    "storage_bucket": "sweatly-e05de.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:359588407273:android:c93e52b4365dddffab0d78",
+        "android_client_info": {
+          "package_name": "com.example.sweatly"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-aWhQkds66JtdkX6V5TirphKgvT-wn5w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
